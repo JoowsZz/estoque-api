@@ -1,0 +1,6 @@
+$kind: http-request
+name: Create Product
+description: Creates a new product
+method: POST
+url: '{{base_url}}/produtos'
+order: 1000

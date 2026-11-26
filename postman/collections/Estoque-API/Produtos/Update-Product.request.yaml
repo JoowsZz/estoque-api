@@ -1,0 +1,9 @@
+$kind: http-request
+name: Update Product
+description: Updates an existing product by ID
+method: PUT
+url: '{{base_url}}/produtos/{{product_id}}'
+order: 2000
+pathVariables:
+  - key: id
+    value: '{{product_id}}'

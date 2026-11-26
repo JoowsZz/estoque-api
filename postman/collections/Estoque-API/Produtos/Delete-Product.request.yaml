@@ -1,0 +1,9 @@
+$kind: http-request
+name: Delete Product
+description: Deletes a product by ID
+method: DELETE
+url: '{{base_url}}/produtos/{{product_id}}'
+order: 3000
+pathVariables:
+  - key: id
+    value: '{{product_id}}'
